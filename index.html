@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gym Membership Record Management</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -26,9 +28,9 @@
 
             <input type="date" id="date">
 
-            <input type="number" id="received" placeholder="Amount Received" min="0">
+            <input type="number" id="received" placeholder="Amount Received" min="0" step="0.01">
 
-            <input type="number" id="pending" placeholder="Amount Pending" min="0">
+            <input type="number" id="pending" placeholder="Amount Pending" min="0" step="0.01">
 
             <button id="saveBtn" type="button">Add Record</button>
         </div>
@@ -55,7 +57,7 @@
 
     </div>
 
-   <script type="module" src="script.js"></script>
+    <script type="module" src="script.js"></script>
 
 </body>
 </html>
