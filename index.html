@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gym Membership Record Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Gym Membership Records</h1>
+        <p class="subtitle">Manage member plans, payments, and joining dates easily</p>
+
+        <div class="form">
+            <h2>Add New Record</h2>
+
+            <input type="text" id="name" placeholder="Enter Member Name">
+
+            <select id="plan">
+                <option value="">Select Membership Plan</option>
+                <option value="1 Month Plan">1 Month Plan</option>
+                <option value="3 Month Plan">3 Month Plan</option>
+                <option value="6 Month Plan">6 Month Plan</option>
+                <option value="12 Month Plan">12 Month Plan</option>
+            </select>
+
+            <input type="date" id="date">
+
+            <input type="number" id="received" placeholder="Amount Received" min="0">
+
+            <input type="number" id="pending" placeholder="Amount Pending" min="0">
+
+            <button id="saveBtn" type="button">Add Record</button>
+        </div>
+
+        <h2>Membership Records</h2>
+
+        <input type="text" id="search" placeholder="Search Member Name...">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Member Name</th>
+                    <th>Plan</th>
+                    <th>Amount Received</th>
+                    <th>Amount Pending</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="recordList">
+            </tbody>
+        </table>
+
+    </div>
+
+   <script type="module" src="script.js"></script>
+
+</body>
+</html>
